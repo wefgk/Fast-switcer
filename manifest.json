@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Fast switcer",
+  "version": "1.0",
+  "description": "Keyboard shortcuts for tab switching",
+  "commands": {
+    "switch_tab_left": {
+      "suggested_key": {
+        "default": "Ctrl+Left"
+      },
+      "description": "Switch to previous tab"
+    },
+    "switch_tab_right": {
+      "suggested_key": {
+        "default": "Ctrl+Right"
+      },
+      "description": "Switch to next tab"
+    },
+    "switch_tab_first": {
+      "suggested_key": {
+        "default": "Ctrl+Home"
+      },
+      "description": "Switch to first tab"
+    },
+    "switch_tab_last": {
+      "suggested_key": {
+        "default": "Ctrl+End"
+      },
+      "description": "Switch to last tab"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
